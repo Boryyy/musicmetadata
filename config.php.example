@@ -1,0 +1,15 @@
+<?php
+/**
+ * Copy this file to config.php and set the paths to ffprobe and ffmpeg.
+ * Run setup-ffmpeg.php to auto-detect or install; it will create config.php for you.
+ *
+ * Example (Windows):
+ *   define('FFPROBE_PATH', 'C:\\ffmpeg\\bin\\ffprobe.exe');
+ *   define('FFMPEG_PATH', 'C:\\ffmpeg\\bin\\ffmpeg.exe');
+ *
+ * Example (Linux / project ffmpeg_build):
+ *   define('FFPROBE_PATH', __DIR__ . '/ffmpeg_build/ffmpeg-n7.0-linux64-gpl/ffprobe');
+ *   define('FFMPEG_PATH', __DIR__ . '/ffmpeg_build/ffmpeg-n7.0-linux64-gpl/ffmpeg');
+ */
+define('FFPROBE_PATH', 'C:\\path\\to\\ffprobe.exe');
+define('FFMPEG_PATH', 'C:\\path\\to\\ffmpeg.exe');

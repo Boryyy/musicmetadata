@@ -1,0 +1,34 @@
+# Local config (paths to ffprobe/ffmpeg) – each environment has its own
+config.php
+
+# Uploaded audio files
+uploads/
+
+# Temp files (cover art, ffmpeg, script runs)
+.tmp/
+
+# Auto-installed ffmpeg from setup-ffmpeg.php – do not commit
+ffmpeg_build/
+ffmpeg_dl.zip
+ffmpeg_dl.tar.xz
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.sublime-*
+
+# Composer (if added later)
+vendor/
+
+# Logs and env (if added later)
+*.log
+.env
+.env.local
